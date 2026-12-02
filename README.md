@@ -8,6 +8,8 @@ This repository is a temporary home for the program. It exists so that the progr
 
 The license is the 3-clause BSD license. Refer to the `LICENSE` file.
 
+![](./images/lumain-sudo.png)
+
 ## Requirements
 
 | Item | Version |
