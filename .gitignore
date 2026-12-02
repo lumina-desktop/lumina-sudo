@@ -1,0 +1,10 @@
+build/
+build-*/
+*.qm
+*.o
+*.swp
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+CMakeCache.txt
+CMakeFiles/
